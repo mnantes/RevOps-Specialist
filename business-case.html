@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Case – RevOps</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/material-components-web@14.0.0/dist/material-components-web.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- cache-busting -->
+  <link rel="stylesheet" href="./css/styles.css?v=revops1">
+</head>
+
+<body class="mdc-typography">
+
+  <header class="mdc-top-app-bar mdc-top-app-bar--fixed">
+    <div class="mdc-top-app-bar__row">
+      <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-start">
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="./index.html">
+          <span class="mdc-button__label">Inicio</span>
+        </a>
+        <span class="mdc-top-app-bar__title">Business Case – RevOps Specialist</span>
+      </section>
+
+      <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-end">
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://www.linkedin.com/in/michel-nantes-msc-375261b4/" target="_blank" rel="noopener">
+          <span class="mdc-button__label">LinkedIn</span>
+        </a>
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://github.com/mnantes" target="_blank" rel="noopener">
+          <span class="mdc-button__label">GitHub</span>
+        </a>
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://www.behance.net/michelnantes/projects" target="_blank" rel="noopener">
+          <span class="mdc-button__label">Behance</span>
+        </a>
+      </section>
+    </div>
+  </header>
+
+  <main class="app mdc-top-app-bar--fixed-adjust">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-title">BLOQUES</div>
+
+        <button class="mdc-button mdc-button--outlined nav-btn" data-block="1">
+          <span class="mdc-button__label">BLOQUE 1</span>
+        </button>
+
+        <button class="mdc-button mdc-button--outlined nav-btn" data-block="2">
+          <span class="mdc-button__label">BLOQUE 2</span>
+        </button>
+
+        <button class="mdc-button mdc-button--outlined nav-btn" data-block="3">
+          <span class="mdc-button__label">BLOQUE 3</span>
+        </button>
+
+        <button class="mdc-button mdc-button--outlined nav-btn" data-block="4">
+          <span class="mdc-button__label">BLOQUE 4</span>
+        </button>
+
+        <button class="mdc-button mdc-button--outlined nav-btn" data-block="5">
+          <span class="mdc-button__label">BLOQUE 5</span>
+        </button>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="content-inner">
+
+        <div class="content-header">
+          <h1 class="mdc-typography--headline5" id="blockTitle">Selecciona un bloque</h1>
+          <p class="mdc-typography--body2 muted" id="blockSubtitle">
+            Haz clic en un bloque del menú lateral para ver el enunciado, el resumen y la respuesta completa.
+          </p>
+        </div>
+
+        <div class="mdc-card card" id="cardEnunciado" hidden>
+          <div class="card-pad">
+            <h2 class="mdc-typography--subtitle1">Enunciado</h2>
+            <div class="mdc-typography--body2 prose" id="blockEnunciado"></div>
+          </div>
+        </div>
+
+        <div class="mdc-card card" id="cardResumen" hidden>
+          <div class="card-pad">
+            <h2 class="mdc-typography--subtitle1">Resumen</h2>
+            <div class="mdc-typography--body2 prose" id="blockSummary"></div>
+
+            <div class="actions">
+              <button class="mdc-button mdc-button--raised" id="toggleBtn">
+                <span class="mdc-button__label">Ver la respuesta completa</span>
+              </button>
+            </div>
+
+            <div class="full" id="blockFull" hidden></div>
+          </div>
+        </div>
+
+        <div class="mdc-card card" id="chartsCard" hidden>
+          <div class="card-pad">
+            <h2 class="mdc-typography--subtitle1">Gráficas</h2>
+            <div class="charts-grid" id="chartsGrid"></div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <span class="mdc-typography--caption">© Michel Nantes — Business Case RevOps</span>
+        </footer>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/material-components-web@14.0.0/dist/material-components-web.min.js"></script>
+
+  <script src="./js/block1.js"></script>
+  <script src="./js/block2.js"></script>
+  <script src="./js/block3.js"></script>
+  <script src="./js/block4.js"></script>
+  <script src="./js/block5.js"></script>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

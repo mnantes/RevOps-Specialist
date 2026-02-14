@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business Case RevOps | Michel Nantes</title>
+
+  <!-- Material Design (MDC Web) -->
+  <link rel="stylesheet" href="https://unpkg.com/material-components-web@14.0.0/dist/material-components-web.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --maxw: 1050px; }
+    body{
+      margin:0;
+      font-family: Roboto, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+      background:#0b0c10;
+      color:#e8eaf0;
+    }
+    a{ color: inherit; }
+    .topbar-btn{ margin-left: 8px; }
+    .container{
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .page{ padding-top: 84px; }
+    .hero{
+      border-radius: 18px;
+      overflow: hidden;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 28px;
+    }
+    .cta-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .muted{ opacity: .80; }
+    .footer{
+      margin-top: 18px;
+      padding: 8px 4px;
+      opacity: .70;
+    }
+    @media (max-width: 600px){
+      .hero{ padding: 18px; }
+    }
+  </style>
+</head>
+
+<body class="mdc-typography">
+  <header class="mdc-top-app-bar mdc-top-app-bar--fixed">
+    <div class="mdc-top-app-bar__row">
+      <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-start">
+        <span class="mdc-top-app-bar__title">Business Case – RevOps Specialist</span>
+      </section>
+      <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-end">
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://www.linkedin.com/in/michel-nantes-msc-375261b4/" target="_blank">LinkedIn</a>
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://github.com/mnantes" target="_blank">GitHub</a>
+        <a class="mdc-button mdc-button--outlined topbar-btn" href="https://www.behance.net/michelnantes/projects" target="_blank">Behance</a>
+      </section>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <section class="hero mdc-elevation--z2">
+        <h1 class="mdc-typography--headline4">Hola Belén Cibeyra y Aitor Rodríguez,</h1>
+
+        <p class="mdc-typography--body1">
+          gracias por la oportunidad de presentar este ejercicio práctico para el rol de <strong>RevOps Specialist</strong>.
+          He preparado el contenido en formato web para que sea fácil de leer, navegar y validar.
+        </p>
+
+        <p class="mdc-typography--body1 muted">
+          Nota: funciona en móvil, pero recomiendo verlo desde un ordenador. Intenté optimizarlo para ser responsivo desde el inicio,
+          aunque pueden existir pequeñas diferencias de visualización según el dispositivo.
+        </p>
+
+        <div class="cta-row">
+          <a class="mdc-button mdc-button--raised" href="./business-case.html">
+            <span class="mdc-button__label">Ir al Business Case</span>
+          </a>
+
+          <a class="mdc-button mdc-button--outlined" href="https://www.linkedin.com/in/michel-nantes-msc-375261b4/" target="_blank">
+            <span class="mdc-button__label">Ver mi LinkedIn</span>
+          </a>
+
+          <a class="mdc-button mdc-button--outlined" href="https://github.com/mnantes" target="_blank">
+            <span class="mdc-button__label">Ver mi GitHub</span>
+          </a>
+
+          <a class="mdc-button mdc-button--outlined" href="https://www.behance.net/michelnantes/projects" target="_blank">
+            <span class="mdc-button__label">Ver mi Behance</span>
+          </a>
+        </div>
+
+        <p class="mdc-typography--caption muted" style="margin-top:12px;">
+          Si prefieren ir directo: <a href="./business-case.html">business-case.html</a>
+        </p>
+      </section>
+
+      <footer class="footer">
+        <span class="mdc-typography--caption">© Michel Nantes — Business Case RevOps</span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/material-components-web@14.0.0/dist/material-components-web.min.js"></script>
+  <script>mdc.autoInit();</script>
+</body>
+</html>

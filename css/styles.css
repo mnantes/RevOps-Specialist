@@ -1,0 +1,247 @@
+:root{
+  --text: #eef2ff;
+  --muted: rgba(238,242,255,.72);
+
+  /* fundo bem mais dinâmico */
+  --bg1: #070A12;
+  --bg2: #0B1022;
+  --bg3: #160B2A;
+
+  /* cards e bordas mais visíveis */
+  --card: rgba(255,255,255,.10);
+  --card-strong: rgba(255,255,255,.14);
+  --border: rgba(255,255,255,.22);
+
+  /* accent (bem perceptível) */
+  --accent: rgba(167, 139, 250, .90);   /* roxo */
+  --accent2: rgba(56, 189, 248, .80);   /* azul */
+
+  --maxw: 1100px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin:0;
+  font-family: Roboto, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+
+  /* mudança NA CARA: gradiente com “luz” roxa e azul */
+  background:
+    radial-gradient(circle at 18% 22%, rgba(167,139,250,.38), transparent 42%),
+    radial-gradient(circle at 82% 78%, rgba(56,189,248,.28), transparent 45%),
+    radial-gradient(circle at 60% 10%, rgba(244,114,182,.16), transparent 38%),
+    linear-gradient(180deg, var(--bg2) 0%, var(--bg1) 55%, var(--bg3) 120%);
+  color: var(--text);
+}
+
+.topbar-btn{ margin-left: 8px; }
+
+.app{
+  display:flex;
+  min-height: calc(100vh - 64px);
+}
+
+/* sidebar mais destacada */
+.sidebar{
+  width: 290px;
+  border-right: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.08) 0%, rgba(255,255,255,.04) 100%);
+}
+
+.sidebar-inner{
+  padding: 18px;
+}
+
+.sidebar-title{
+  font-size: 13px;
+  opacity: .9;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+/* botões da navegação mais “Material” e com hover visível */
+.nav-btn{
+  width: 100%;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+  border-color: rgba(255,255,255,.22) !important;
+}
+
+.nav-btn:hover{
+  background: rgba(255,255,255,.08);
+}
+
+.nav-btn.active{
+  background: rgba(167,139,250,.16);
+  border-color: rgba(167,139,250,.55) !important;
+}
+
+.content{
+  flex: 1;
+  overflow: auto;
+}
+
+.content-inner{
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 18px 16px;
+}
+
+.content-header{
+  padding: 8px 2px 12px 2px;
+}
+
+/* linha de destaque no título do bloco */
+#blockTitle{
+  position: relative;
+  padding-left: 12px;
+}
+#blockTitle::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top: 8px;
+  height: 70%;
+  width: 4px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent2) 100%);
+}
+
+.muted{ color: var(--muted); }
+
+/* cards mais claros + borda mais presente + sombra */
+.card{
+  margin-top: 14px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  backdrop-filter: blur(10px);
+}
+
+.card-pad{
+  padding: 18px;
+}
+
+.actions{
+  margin-top: 14px;
+  display:flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* botão primary com mais “cara” */
+.mdc-button--raised{
+  background: linear-gradient(90deg, rgba(167,139,250,.85), rgba(56,189,248,.75)) !important;
+  color: #0b1022 !important;
+  font-weight: 700;
+}
+
+.full{
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,.20);
+}
+
+/* Enunciado e resumo */
+.prose{
+  line-height: 1.7;
+  font-size: 15.5px;
+}
+
+.prose p{
+  margin: 0 0 12px 0;
+}
+
+/* Respuesta completa mais confortável */
+.full-prose{
+  line-height: 1.82;
+  font-size: 15.8px;
+  letter-spacing: .12px;
+}
+
+.full-prose h2{
+  margin: 8px 0 10px 0;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.full-prose h3{
+  margin: 18px 0 10px 0;
+  font-size: 17.5px;
+  font-weight: 800;
+  opacity: .98;
+}
+
+.full-prose h4{
+  margin: 14px 0 8px 0;
+  font-size: 15.8px;
+  font-weight: 800;
+  opacity: .95;
+}
+
+.full-prose p{
+  margin: 0 0 12px 0;
+}
+
+.full-prose .lead{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.full-prose ol{
+  margin: 8px 0 14px 22px;
+  padding: 0;
+}
+
+.full-prose li{
+  margin: 8px 0;
+}
+
+.spacer{
+  height: 12px;
+}
+
+/* Gráficas */
+.charts-grid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.chart-tile{
+  border-radius: 16px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.18);
+  padding: 12px;
+}
+
+.chart-tile img{
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.16);
+  display:block;
+}
+
+.chart-label{
+  margin-top: 8px;
+  opacity: .9;
+  font-size: 13px;
+}
+
+/* Footer */
+.footer{
+  margin-top: 16px;
+  padding: 10px 2px;
+  opacity: .75;
+}
+
+/* responsivo */
+@media (max-width: 860px){
+  .app{ flex-direction: column; }
+  .sidebar{ width: 100%; }
+  .charts-grid{ grid-template-columns: 1fr; }
+}
